@@ -16,6 +16,7 @@ privacy.html            Política de privacidad
 styles.css              Estilos compartidos (sin fuentes ni recursos externos)
 404.html                Página 404
 _headers                Cabeceras de seguridad y CSP para Cloudflare Pages
+_redirects              Evita publicar README.md y .gitignore como páginas
 robots.txt
 sitemap.xml
 assets/
@@ -32,9 +33,11 @@ Abre `index.html` en un navegador o sirve la carpeta con cualquier servidor est�
 npx wrangler pages dev . --port 8788
 ```
 
-(sustituye `<puerto>` por el que muestre Wrangler y abre `http://127.0.0.1:8788/privacy`).
+Abre `http://127.0.0.1:8788/` y `http://127.0.0.1:8788/privacy`.
 
 ## Despliegue en Cloudflare Pages (plan gratuito)
+
+Estado actual: publicado en `https://he4r.pages.dev/` con integración GitHub y despliegue automático desde `main`.
 
 Opción A — integración con GitHub (recomendada, despliegue automático):
 
@@ -79,5 +82,5 @@ No se deben cambiar Client IDs, secretos, scopes ni el flujo OAuth de la app par
 ## Datos de la política
 
 - Fecha de última actualización: 24 de diciembre de 2026.
-- Contacto de privacidad: `andresmarzan2@gmail.com` (correo de soporte configurado en Google Cloud Console).
+- Contacto de privacidad: `andresmarzan2@gmail.com` (confirmado por el responsable del proyecto).
 - La política se basa en la implementación real de `he4r-sync` a fecha 2026-12-24. Si cambia el comportamiento de la app (por ejemplo, se aplica la opción Wi‑Fi only, cambia el almacenamiento de tokens en Android o se añade telemetría), hay que actualizar `privacy.html` y la fecha.
